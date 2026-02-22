@@ -1,0 +1,1 @@
+Test de l'option -t avec une heure >= 24. Le programme doit retourner une erreur.

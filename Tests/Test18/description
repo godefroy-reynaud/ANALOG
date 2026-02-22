@@ -1,0 +1,1 @@
+Test de l'option -t avec une heure negative (-1). Le -1 est interprete comme une option invalide car commence par '-'.

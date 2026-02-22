@@ -1,0 +1,1 @@
+Test avec l'option -t sans spécifier l'heure, doit retourner un code d'erreur 1.

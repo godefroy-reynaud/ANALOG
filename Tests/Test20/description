@@ -1,0 +1,1 @@
+Test de la conversion UTC avec debordement negatif: 1h local en UTC+2 doit donner 23h UTC.

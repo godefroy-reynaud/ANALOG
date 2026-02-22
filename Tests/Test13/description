@@ -1,0 +1,1 @@
+Test avec un fichier log vide, doit retourner un code 0 avec sortie vide.

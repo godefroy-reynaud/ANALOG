@@ -1,0 +1,1 @@
+Test avec l'option -g sans spécifier le fichier DOT, doit retourner un code d'erreur 1.

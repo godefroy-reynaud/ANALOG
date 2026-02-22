@@ -1,0 +1,1 @@
+Test de la conversion UTC avec debordement: 23h local en UTC-3 doit donner 2h UTC.

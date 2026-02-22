@@ -1,0 +1,1 @@
+Test avec une option inconnue (-x), doit retourner un code d'erreur 1.

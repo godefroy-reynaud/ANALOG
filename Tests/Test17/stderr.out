@@ -1,0 +1,2 @@
+Usage: ../../analog [-e] [-g dotfile] [-t heure] logfile
+       heure doit etre comprise entre 0 et 23
